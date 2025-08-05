@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #f8fa 0%, #dbea 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: #f59e42;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 2.5rem 2rem 2rem 2rem;
+    max-width: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #2589;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.mode-select {
+    display: flex;
+    gap: 1rem;
+}
+
+.mode-btn {
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background: #3b8f;
+    color: #ffff58;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.mode-btn:hover, .mode-btn.active {
+    background: #256f;
+}
+.players {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333477;
+}
+.player.active {
+    color: #2563ff;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    grid-template-rows: repeat(3, 60px);
+    gap: 10px;
+    margin: 1rem 0;
+}
+.cell {
+    width: 60px;
+    height: 60px;
+    background: #f1f5;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #256;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.cell:hover {
+    background: #dbea;
+}
+
+.game-status {
+    min-height: 24px;
+    font-size: 1.1rem;
+    color: #ef4444;
+    font-weight: 500;
+    text-align: center;
+}
+.reset-btn {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background: #f59e42;
+    color: #fff8;
+    cursor: pointer;
+    transition:background 0.2s;
+}
+.reset-btn:hover {
+    background: #ea580c;
+}
